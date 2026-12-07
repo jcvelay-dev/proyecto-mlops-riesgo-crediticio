@@ -1,0 +1,6 @@
+﻿NAME                             READY   STATUS    RESTARTS   AGE
+modelo-riesgo-84db7bc885-65bzh   1/1     Running   0          82s
+modelo-riesgo-84db7bc885-qsv6w   1/1     Running   0          147m
+modelo-riesgo-84db7bc885-s476g   1/1     Running   0          147m
+modelo-riesgo-84db7bc885-sxppl   1/1     Running   0          132m
+modelo-riesgo-84db7bc885-xddth   1/1     Running   0          132m

@@ -1,0 +1,6 @@
+﻿NAME                             READY   STATUS    RESTARTS   AGE   IP            NODE                    NOMINATED NODE   READINESS GATES
+modelo-riesgo-84db7bc885-fs85t   1/1     Running   0          85m   10.244.0.11   desktop-control-plane   <none>           <none>
+modelo-riesgo-84db7bc885-qsv6w   1/1     Running   0          99m   10.244.0.9    desktop-control-plane   <none>           <none>
+modelo-riesgo-84db7bc885-s476g   1/1     Running   0          99m   10.244.0.10   desktop-control-plane   <none>           <none>
+modelo-riesgo-84db7bc885-sxppl   1/1     Running   0          84m   10.244.0.12   desktop-control-plane   <none>           <none>
+modelo-riesgo-84db7bc885-xddth   1/1     Running   0          84m   10.244.0.13   desktop-control-plane   <none>           <none>
